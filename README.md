@@ -32,7 +32,7 @@ Future phases will add an OLAP analytics layer, ETL pipelines, and Parquet-based
 ---
 
 ## Repository Structure
-
+```
 coffee-service/
 ├── app/
 │   ├── backend/
@@ -88,7 +88,7 @@ coffee-service/
         └── identity/
             ├── aws/
             └── azure/
-
+```
 
 ---
 
